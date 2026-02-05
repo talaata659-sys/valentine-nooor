@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>محتوى خاص</title>
+  <style>
+    body {
+      margin: 0;
+      background: #0b0b0b;
+      color: #fff;
+      font-family: Tahoma;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      text-align: center;
+    }
+    .box {
+      background: #111;
+      padding: 30px;
+      border-radius: 20px;
+      width: 85%;
+      max-width: 350px;
+    }
+    input {
+      width: 100%;
+      padding: 14px;
+      margin-top: 15px;
+      border-radius: 12px;
+      border: none;
+      text-align: center;
+      font-size: 16px;
+    }
+    button {
+      margin-top: 20px;
+      width: 100%;
+      padding: 14px;
+      border-radius: 14px;
+      border: none;
+      background: #ff0055;
+      color: white;
+      font-size: 17px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+<div class="box">
+  <h2>🔒 محتوى خاص</h2>
+  <p>من فضلك أدخل كلمة المرور للمتابعة</p>
+  <input type="password" id="pass" placeholder="••••">
+  <button onclick="check()">دخول</button>
+</div>
+
+<script>
+function check() {
+  if (document.getElementById("pass").value === "nooor") {
+    window.location.href = "love.html";
+  } else {
+    alert("كلمة المرور غير صحيحة");
+  }
+}
+</script>
+
+</body>
+</html>
